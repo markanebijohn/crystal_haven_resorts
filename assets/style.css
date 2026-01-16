@@ -1,0 +1,46 @@
+
+
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+    }
+    .hero-section {
+      background: url('images/hotel-banner.jpg') center/cover no-repeat;
+      color: white;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: bold;
+      color: black;
+    }
+    .hero-section p {
+      font-size: 1.2rem;
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #212529;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+    .img-fluid {
+      size: 2000px; ;
+
+    }
+
+     .h1{
+color: blue;
+     }
+
+
